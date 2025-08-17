@@ -1,0 +1,22 @@
+<div class="container">
+    <h3>Product List</h3>
+    <div class="table-responsive">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>{{ product.name }}</td>
+                    <td>{{ product.price }}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <p>
+        <a class="btn btn-primary" (click)="onBack()">Back</a>
+    </p>
+</div>
